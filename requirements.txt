@@ -1,0 +1,9 @@
+# Sistema de Organização de Finanças Pessoais
+# Nenhuma dependência externa necessária - usa apenas bibliotecas padrão do Python
+
+# Python >= 3.7 (requerido para dataclasses)
+
+# Para desenvolvimento (opcional):
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
